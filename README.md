@@ -1,6 +1,5 @@
 ﻿# Splunk Detection Lab
 
-![Focus](https://img.shields.io/badge/Focus-Splunk%20Detection-blue)
 ![Role](https://img.shields.io/badge/Role-SOC%20Analyst-green)
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
 
@@ -10,14 +9,12 @@ Splunk Detection Lab is a defensive SIEM project that shows how I would build, d
 
 ![Splunk Detection Lab report preview](docs/screenshots/report-preview.png)
 
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Target role | SOC Analyst / SIEM Analyst |
 | Strongest proof | SPL detections, synthetic authentication logs, analyst playbook, tests |
 | Start here | [docs/analyst-playbook.md](docs/analyst-playbook.md) |
-| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
 | Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 The project uses safe synthetic authentication logs and includes:
@@ -27,10 +24,6 @@ The project uses safe synthetic authentication logs and includes:
 - Python validation logic to prove the detection ideas work on sample data.
 - Unit tests for brute-force, password spray, privileged login, and suspicious source detection.
 - Analyst notes covering evidence, false positives, and triage actions.
-
-## Why This Helps Employers
-
-Entry-level SOC roles often ask for SIEM familiarity. This project demonstrates that I understand more than tool names: I can describe what data is needed, write detection logic, validate it, and explain how an analyst should investigate the result.
 
 ## Detection Use Cases
 
