@@ -1,21 +1,21 @@
-﻿# Splunk Detection Lab
+# Splunk Detection Lab
 
-![Role](https://img.shields.io/badge/Role-SOC%20Analyst-green)
-![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
+[![CI](https://github.com/Khanu123/splunk-detection-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/splunk-detection-lab/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-Splunk Detection Lab is a defensive SIEM project that shows how I would build, document, and validate beginner-friendly SOC detections using Splunk SPL.
+Splunk SPL detections for common account attacks, each validated against sample authentication logs and documented with an analyst playbook.
+
+## ATT&CK coverage
+
+| Detection | File | Technique |
+|---|---|---|
+| Brute-force login | [`spl/bruteforce_login.spl`](spl/bruteforce_login.spl) | [T1110.001 Password Guessing](https://attack.mitre.org/techniques/T1110/001/) |
+| Password spraying | [`spl/password_spray.spl`](spl/password_spray.spl) | [T1110.003 Password Spraying](https://attack.mitre.org/techniques/T1110/003/) |
+| Privileged login from an unusual source | [`spl/privileged_unusual_source.spl`](spl/privileged_unusual_source.spl) | [T1078 Valid Accounts](https://attack.mitre.org/techniques/T1078/) |
 
 ## Screenshot
 
 ![Splunk Detection Lab report preview](docs/screenshots/report-preview.png)
-
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | SPL detections, synthetic authentication logs, analyst playbook, tests |
-| Start here | [docs/analyst-playbook.md](docs/analyst-playbook.md) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 The project uses safe synthetic authentication logs and includes:
 
